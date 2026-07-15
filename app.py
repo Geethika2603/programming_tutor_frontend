@@ -2,7 +2,7 @@ import os
 import requests
 import gradio as gr
 
-URL = "https://programming-tutor-backend-9mrb.onrender.com/docs#/default/ask_ask_post"   # Replace with your Render backend URL after deployment
+URL = "https://programming-tutor-backend-9mrb.onrender.com/ask"   # Replace with your Render backend URL after deployment
 
 def ask(q, lang, diff):
     r = requests.post(
